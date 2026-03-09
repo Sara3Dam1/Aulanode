@@ -1,0 +1,7 @@
+a = ('AO',)
+b = ('ZENO',)
+c = ('YONA',)
+print(type(a))
+print(type(b))
+print(type(c))
+print(b)
